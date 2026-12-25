@@ -1,12 +1,12 @@
-\# 🌙 Zippto – Night Owl Analytics
+🌙 Zippto – Night Owl Analytics
 
 
 
-\### Late-Night Delivery: Growth, Customer Behaviour and Operational Performance
+Late-Night Delivery: Growth, Customer Behaviour and Operational Performance
 
 
 
-\## 📌 Project Overview
+📌 Project Overview
 
 
 
@@ -18,7 +18,7 @@ The project uses Python-based data analysis and an interactive Streamlit dashboa
 
 
 
-\## 🎯 Project Objectives
+🎯 Project Objectives
 
 
 
@@ -38,7 +38,7 @@ The project uses Python-based data analysis and an interactive Streamlit dashboa
 
 
 
-\## 🛠️ Tools and Technologies
+🛠️ Tools and Technologies
 
 
 
@@ -62,29 +62,29 @@ The project uses Python-based data analysis and an interactive Streamlit dashboa
 
 
 
-\## 📊 Analysis Methodology
+📊 Analysis Methodology
 
 
 
-1\. \*\*Data Preparation:\*\* Loaded the dataset, standardized column names and processed timestamps into Indian Standard Time (IST).
+1\. Data Preparation: Loaded the dataset, standardized column names and processed timestamps into Indian Standard Time (IST).
 
-2\. \*\*Exploratory Data Analysis:\*\* Examined order volumes, order statuses, customer activity and order sources.
+2\. Exploratory Data Analysis: Examined order volumes, order statuses, customer activity and order sources.
 
-3\. \*\*Night Order Analysis:\*\* Classified orders between 10 PM and 6 AM as night orders.
+3\. Night Order Analysis: Classified orders between 10 PM and 6 AM as night orders.
 
-4\. \*\*Customer Behaviour:\*\* Analysed repeat purchasing patterns among night-order customers.
+4\. Customer Behaviour: Analysed repeat purchasing patterns among night-order customers.
 
-5\. \*\*Source Comparison:\*\* Compared App and Legacy POS order volumes and average GMV.
+5\. Source Comparison: Compared App and Legacy POS order volumes and average GMV.
 
-6\. \*\*Delivery Performance:\*\* Calculated on-time delivery rates and average delivery time.
+6\. Delivery Performance: Calculated on-time delivery rates and average delivery time.
 
-7\. \*\*Financial Proxy Analysis:\*\* Calculated a city-wise night contribution proxy using GMV minus discounts plus delivery fees. This is a proxy, not actual profit or contribution margin.
+7\. Financial Proxy Analysis: Calculated a city-wise night contribution proxy using GMV minus discounts plus delivery fees. This is a proxy, not actual profit or contribution margin.
 
-8\. \*\*Dashboard Development:\*\* Built an interactive Streamlit dashboard with filters and visualizations.
+8\. Dashboard Development: Built an interactive Streamlit dashboard with filters and visualizations.
 
 
 
-\## 📈 Key Findings
+📈 Key Findings
 
 
 
@@ -106,7 +106,7 @@ The following figures are from the dashboard's displayed overall view:
 
 
 
-\### Key Observations
+Key Observations
 
 
 
@@ -122,7 +122,7 @@ The following figures are from the dashboard's displayed overall view:
 
 
 
-\## 📊 Dashboard Features
+📊 Dashboard Features
 
 
 
@@ -148,11 +148,11 @@ The following figures are from the dashboard's displayed overall view:
 
 
 
-\## 🚀 Live Dashboard
+🚀 Live Dashboard
 
 
 
-\*\*Explore the deployed interactive dashboard:\*\*
+Explore the deployed interactive dashboard:
 
 
 
@@ -160,7 +160,7 @@ The following figures are from the dashboard's displayed overall view:
 
 
 
-\## 📷 Dashboard Screenshots
+📷 Dashboard Screenshots
 
 
 
@@ -182,59 +182,7 @@ Screenshots will be available in the `outputs/screenshots/` directory.
 
 
 
-\## 💻 Run the Project Locally
-
-
-
-Clone the repository:
-
-
-
-```bash
-
-git clone https://github.com/Swetha-50/Zippto-Night-Owl-Analytics.git
-
-```
-
-
-
-Navigate to the project directory:
-
-
-
-```bash
-
-cd Zippto-Night-Owl-Analytics
-
-```
-
-
-
-Install the dependencies:
-
-
-
-```bash
-
-pip install -r requirements.txt
-
-```
-
-
-
-Run the Streamlit dashboard:
-
-
-
-```bash
-
-python -m streamlit run dashboard/app.py
-
-```
-
-
-
-\## 📁 Project Structure
+📁 Project Structure
 
 
 
@@ -278,7 +226,7 @@ Zippto-Night-Owl-Analytics/
 
 
 
-\## 🔮 Future Improvements
+🔮 Future Improvements
 
 
 
@@ -292,11 +240,11 @@ Zippto-Night-Owl-Analytics/
 
 
 
-\## 👩‍💻 Author
+👩‍💻 Author
 
 
 
-\*\*Swetha Thiruvenkatam\*\*
+Swetha Thiruvenkatam
 
 
 
@@ -308,5 +256,5 @@ GitHub: \[Swetha-50](https://github.com/Swetha-50)
 
 
 
-\*Built with Python, Pandas, Plotly and Streamlit.\*
+Built with Python, Pandas, Plotly and Streamlit.
 
