@@ -156,28 +156,6 @@ Explore the deployed interactive dashboard:
 
 
 
-📷 Dashboard Screenshots
-
-
-
-Screenshots will be available in the `outputs/screenshots/` directory.
-
-
-
-\- Dashboard Overview
-
-\- Order Status Distribution
-
-\- Night Orders by Hour
-
-\- Customer Repeat Behaviour
-
-\- Delivery Performance
-
-\- Revenue Analysis
-
-
-
 🔮 Future Improvements
 
 
