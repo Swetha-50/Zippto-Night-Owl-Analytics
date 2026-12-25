@@ -25,9 +25,7 @@ st.subheader(
 
 @st.cache_data
 def load_data():
-    data = pd.read_csv(
-        r"D:\Zippto_Night_Owl\cleaned_data\cleaned_orders.csv"
-    )
+    data = pd.read_csv("../cleaned_data/cleaned_orders.csv")
 
     data.columns = data.columns.str.strip().str.lower()
 
@@ -513,3 +511,4 @@ st.dataframe(
     filtered_data,
     use_container_width=True
 )
+
