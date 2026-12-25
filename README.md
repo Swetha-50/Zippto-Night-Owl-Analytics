@@ -44,8 +44,6 @@ The project uses Python-based data analysis and an interactive Streamlit dashboa
 
 | Technology | Purpose |
 
-|---|---|
-
 | Python | Data analysis |
 
 | Pandas | Data cleaning and manipulation |
@@ -93,8 +91,6 @@ The following figures are from the dashboard's displayed overall view:
 
 
 | KPI | Result |
-
-|---|---:|
 
 | Delivered Orders | 316,981 |
 
@@ -182,50 +178,6 @@ Screenshots will be available in the `outputs/screenshots/` directory.
 
 
 
-📁 Project Structure
-
-
-
-```text
-
-Zippto-Night-Owl-Analytics/
-
-│
-
-├── cleaned\_data/
-
-│   └── cleaned\_orders.csv
-
-│
-
-├── dashboard/
-
-│   └── app.py
-
-│
-
-├── notebooks/
-
-│
-
-├── outputs/
-
-│   └── screenshots/
-
-│
-
-├── reports/
-
-│
-
-├── requirements.txt
-
-└── README.md
-
-```
-
-
-
 🔮 Future Improvements
 
 
@@ -251,8 +203,6 @@ Swetha Thiruvenkatam
 GitHub: \[Swetha-50](https://github.com/Swetha-50)
 
 
-
-\---
 
 
 
