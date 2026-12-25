@@ -1,0 +1,26 @@
+Question,Result
+Q1 Delivered orders,316981
+Q2 Net GMV by city,"                   GMV  Refunded_GMV      Net_GMV
+Bengaluru  32768928.70    -645156.96  32123771.74
+Mumbai     29750190.00    -586162.51  29164027.49
+Gurugram   17351666.92    -334294.26  17017372.66
+Hyderabad  17133019.82    -317167.30  16815852.52"
+Q3 Night order share,16.89
+Q4 Night and day AOV,"                Total_GMV  Total_Orders         AOV
+order_period                                       
+Day           83063651.18        144383  575.300771
+Night         13940154.26         29343  475.075972"
+Q5 On-time percentage,"order_period
+Day      66.584016
+Night    80.312170"
+Q6 Contribution margin,"  Period  Total_Orders  Total_Contribution  Contribution_Per_Order
+0  Night         29343       -7.148931e+05              -24.363325
+1    Day        144383        1.369948e+07               94.882926"
+Q7 Lowest night margin city,Hyderabad
+Q8 Night repeat rate,85.72
+Q9 Refund rate,"order_period
+Day      1.810398
+Night    2.718752"
+Q10 Duplicate rows removed,3702
+Q11 UTC timestamp rows,102224
+Q12 Experiment lift,14.85
