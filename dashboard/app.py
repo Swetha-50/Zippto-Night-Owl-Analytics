@@ -1,7 +1,8 @@
-
+from pathlib import Path
 import streamlit as st
 import pandas as pd
 import plotly.express as px
+from pathlib import Path
 
 # --------------------------------------------------
 # PAGE CONFIGURATION
@@ -25,7 +26,11 @@ st.subheader(
 
 @st.cache_data
 def load_data():
-    data = pd.read_csv("../cleaned_data/cleaned_orders.csv")
+    base_dir = Path(__file__).resolve().parent.parent
+
+    data_path = base_dir / "cleaned_data" / "cleaned_orders.csv"
+
+    data = pd.read_csv(data_path)
 
     data.columns = data.columns.str.strip().str.lower()
 
